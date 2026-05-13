@@ -17,7 +17,7 @@ authors:
     orcid: 'https://orcid.org/0000-0002-6001-9040'
   - given-names: Antonietta
     family-names: Guagliardi
-    email: antonella.guagliardi@ic.cnr.it
+    email: antonietta.guagliardi@cnr.it
     affiliation: National Research Council - Crystallography Institute
     orcid: 'https://orcid.org/0000-0001-6390-2114'
 doi: '10.1038/s41524-024-01241-6'
@@ -25,7 +25,7 @@ repository-code: 'https://github.com/DeByeUSerSYstem/QDots-sizer'
 abstract: >-
   Deep Learning model for the automated size classification
   of Quantum Dots in both colloidal and dry states from
-  Wide-Angle x-ray Total Scattering  data.
+  Wide-Angle X-ray Total Scattering  data.
 keywords:
   - quantum dots
   - deep learning
